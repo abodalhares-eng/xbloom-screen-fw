@@ -13,3 +13,4 @@
 2.3.4 Improvements and bug fixes
 2.4.0 Improvements and bug fixes
 2.4.1 Improvements and bug fixes
+2.4.2 Improvements and bug fixes
