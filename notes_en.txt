@@ -11,3 +11,4 @@
 2.3.2 Whether the card size suits the screen
 2.3.3 Save the backups to the iPhone
 2.3.4 Improvements and bug fixes
+2.4.0 Improvements and bug fixes
