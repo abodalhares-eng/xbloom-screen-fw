@@ -20,3 +20,4 @@
 2.4.6 The brewer and grinder come back if the screen loses power mid-job
 2.4.7 A tare key on the grinder
 2.4.8 Improvements and bug fixes
+2.4.9 Improvements and bug fixes
