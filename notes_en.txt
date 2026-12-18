@@ -26,3 +26,4 @@
 2.4.12 Improvements and bug fixes
 2.4.13 Improvements and bug fixes
 2.4.14 Improvements and bug fixes
+2.4.15 Improvements and bug fixes
