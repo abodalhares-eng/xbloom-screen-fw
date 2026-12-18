@@ -25,3 +25,4 @@
 2.4.11 A default recipe order in settings
 2.4.12 Improvements and bug fixes
 2.4.13 Improvements and bug fixes
+2.4.14 Improvements and bug fixes
